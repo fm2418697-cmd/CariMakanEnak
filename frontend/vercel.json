@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://vercel.com/haidirss-projects/cari-makan-enak/CSCPiJtSTgrv1PQP1r2BR8FRjvWC*"
+      "destination": "https://cari-makan-enak-qep2owoxk-haidirss-projects.vercel.app*"
     }
   ]
 }
